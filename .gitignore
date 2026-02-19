@@ -1,0 +1,30 @@
+# CMake Build
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.cmake
+!CMakeLists.txt
+
+# Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.user
+*.sdf
+*.opensdf
+*.suo
+
+# JUCE
+JuceLibraryCode/
+JUCE/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Agent
+.gemini/
+.agent/
+brain/
